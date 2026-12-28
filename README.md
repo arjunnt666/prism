@@ -1,6 +1,6 @@
 How I would explain prism if someone asked where the numbers came from
 
-I capture a ranking snapshot. the repo ships an offline sample provider so you can do this without hitting the live web. then I extract boring, checkable features (title tokens, path depth, rich bits). then I diff two snapshots and say who moved up, who dropped, who is new. `history` lists stored runs. `report` is first vs last shifts. those snapshots can roll into a competitor map across queries.
+I capture a ranking snapshot. the repo ships an offline sample provider so you can do this without hitting the live web. then I extract boring, checkable features (title tokens, path depth, rich bits). then I diff two snapshots and say who moved up, who dropped, who is new. `history` lists stored runs. `report` is first vs last shifts. the json dir store names each file after the snapshot id. those snapshots can roll into a competitor map across queries.
 
 Public data only. if a source is not clearly public and permitted, it is not in here.
 
